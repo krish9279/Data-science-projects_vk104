@@ -107,14 +107,6 @@ Description: Developed a computer vision application capable of detecting and re
 
 What it shows: Demonstrates strong knowledge of computer vision, image processing, facial recognition techniques, feature engineering, and machine learning workflows. Highlights the ability to work with real-world visual data, build intelligent recognition systems, and apply AI-driven solutions for identity verification and surveillance-related applications.
 
-🔟 Market Analysis    
-
-Description:
-Developed an end-to-end market intelligence and analytics solution for a retail banking company company by gathering industrial market data through web scraping
-
-What it shows:
-Demonstrates strong knowledge of web scraping, natural language processing (NLP), data preprocessing, sentiment analysis, topic modeling, exploratory data analysis (EDA), and data visualization. Highlights the ability to collect and analyze unstructured and structured data, uncover market trends, generate actionable business insights, and build data-driven solutions for competitive intelligence, market research, and predictive maintenance applications.
-
 
 🔟 Company Analysis    
 
