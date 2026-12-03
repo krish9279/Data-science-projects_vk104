@@ -116,6 +116,15 @@ What it shows:
 Demonstrates strong knowledge of web scraping, natural language processing (NLP), data preprocessing, sentiment analysis, topic modeling, exploratory data analysis (EDA), and data visualization. Highlights the ability to collect and analyze unstructured and structured data, uncover market trends, generate actionable business insights, and build data-driven solutions for competitive intelligence, market research, and predictive maintenance applications.
 
 
+🔟 Company Analysis    
+
+Description:
+Developed an end-to-end market intelligence and analytics solution of a pharmaceutical company's performance by examining data from industry reports and other relevant pharma publications.
+
+What it shows:
+Demonstrates strong knowledge of web scraping, natural language processing (NLP), data preprocessing, sentiment analysis, topic modeling, exploratory data analysis (EDA), and data visualization. Highlights the ability to collect and analyze unstructured and structured data, uncover market trends, generate actionable business insights, and build data-driven solutions for competitive intelligence, market research, and predictive maintenance applications.
+
+
 👤 About Me
 
 I am an aspiring Data Scientist with hands‑on experience in Python‑based data analysis, machine learning, and visualization. I am actively seeking opportunities where I can apply data‑driven thinking to real‑world problems.
